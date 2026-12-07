@@ -1,0 +1,71 @@
+{
+ "duracion_hasta_jefe": 90,
+ "zona_minima": 0.55,
+ "dano_fuera_zona": 9,
+ "virus": {
+  "normal": {
+   "vida": 20,
+   "velocidad": 60,
+   "dano": 5,
+   "puntos": 10
+  },
+  "rapido": {
+   "vida": 10,
+   "velocidad": 105,
+   "dano": 4,
+   "puntos": 10
+  },
+  "tanque": {
+   "vida": 70,
+   "velocidad": 45,
+   "dano": 10,
+   "puntos": 30
+  }
+ },
+ "jefe": {
+  "vida": 550,
+  "velocidad": 38,
+  "dano": 14,
+  "puntos": 500
+ },
+ "robot": {
+  "vida": 150,
+  "velocidad": 210,
+  "cadencia": 0.45,
+  "dano": 10,
+  "alcance": 330,
+  "proyectiles": 1,
+  "invulnerable_tras_golpe": 0.8,
+  "cura_por_cristal": 1.5
+ },
+ "xp": {
+  "inicial": 6,
+  "multiplicador": 1.35
+ },
+ "zona_fases": [
+  {
+   "espera": 25,
+   "cierra": 12,
+   "hasta": 0.85
+  },
+  {
+   "espera": 20,
+   "cierra": 12,
+   "hasta": 0.7
+  },
+  {
+   "espera": 12,
+   "cierra": 9,
+   "hasta": 0.55
+  }
+ ],
+ "_ayuda_zona": "Cada fase: 'espera' segundos quieta, después tarda 'cierra' segundos en achicarse hasta 'hasta' (1.0 = placa entera). Las 3 fases suman 90 s = justo cuando aparece el jefe (duracion_hasta_jefe).",
+ "spawn": {
+  "espera_inicial": 1.5,
+  "espera_minima": 0.7,
+  "acelera_por_segundo": 0.006,
+  "segundos_para_sumar_uno": 60,
+  "maximo_virus": 70,
+  "_ayuda": "Más 'espera' = salen menos virus. maximo_virus = cuántos puede haber a la vez."
+ }
+}

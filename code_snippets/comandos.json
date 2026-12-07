@@ -1,0 +1,44 @@
+[
+ {
+  "id": "fast",
+  "palabra": "FAST",
+  "verbo": "SHOOT",
+  "texto": "Dispara más rápido",
+  "icono": "res://assets/ui/iconos_mejoras/Icono-SHOOT-FAST-512.png"
+ },
+ {
+  "id": "twice",
+  "palabra": "TWICE",
+  "verbo": "FIRE",
+  "texto": "Un proyectil más",
+  "icono": "res://assets/ui/iconos_mejoras/Icono-FIRE-TWICE-512.png"
+ },
+ {
+  "id": "hard",
+  "palabra": "HARD",
+  "verbo": "HIT",
+  "texto": "Más daño",
+  "icono": "res://assets/ui/iconos_mejoras/Icono-HIT-HARD-512.png"
+ },
+ {
+  "id": "far",
+  "palabra": "FAR",
+  "verbo": "AIM",
+  "texto": "Más alcance",
+  "icono": "res://assets/ui/iconos_mejoras/Icono-AIM-FAR-512.png"
+ },
+ {
+  "id": "team",
+  "palabra": "TOGETHER",
+  "verbo": "FIGHT",
+  "texto": "Un dron aliado te acompaña",
+  "icono": "res://assets/ui/iconos_mejoras/Icono-FIGHT-TOGETHER-512.png"
+ },
+ {
+  "id": "heal",
+  "palabra": "AGAIN",
+  "verbo": "SMILE",
+  "texto": "Recuperás vida",
+  "icono": "res://assets/ui/iconos_mejoras/Icono-SMILE-AGAIN-512.png"
+ }
+]
